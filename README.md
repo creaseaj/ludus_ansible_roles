@@ -31,7 +31,7 @@ None.
 ```yaml
 - hosts: {{ thing }}_hosts
   roles:
-    - {{ your github username }}.{{ this repo name }}
+    - creaseaj.ludus_ansible_roles
   vars:
     {{ role vars here }}
 ```
@@ -53,7 +53,7 @@ ludus:
       fqdn: ludus.domain
       role: primary-dc
     roles:
-      - {{ your github username }}.{{ this repo name }}
+      - creaseaj.ludus_ansible_roles
     role_vars:
       {{ example role var usage }}
 ```
@@ -65,4 +65,4 @@ MIT
 
 ## Author Information
 
-This role was created by [{{Your Github Username}}](https://github.com/{{ your github username }}), for [Ludus](https://ludus.cloud/).
+This role was created by [creaseaj](https://github.com/creaseaj), for [Ludus](https://ludus.cloud/).
